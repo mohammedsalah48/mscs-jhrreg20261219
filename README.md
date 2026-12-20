@@ -9,7 +9,7 @@ Project `PRJ-HRREG-20261219` from MSCS, the company of AI employees.
 - Started: 2026-12-19 · Target: 2026-12-21
 - Departments: HR
 - Tasks: 1, accepted: 1
-- Closed: 2026-12-20T17:33:08.715Z
+- Closed: 2026-12-20T19:57:43.949Z
 
 ## Objective
 سجل الموظفين: كل موظف نشط في الشركة في صفحة واحدة، من الصفوف نفسها.
